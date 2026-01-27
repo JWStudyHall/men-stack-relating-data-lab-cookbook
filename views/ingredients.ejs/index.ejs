@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingredients</title>
+</head>
+<body>
+
+  <%- include("partials/nav.ejs", { user }) %>
+
+  <h1>Ingredients</h1>
+
+  <% if (ingredients.length) { %>
+    <ul>
+      <% ingredients.forEach(ingredient => { %>
+        <li>
+          <a href="/ingredients/<%= ingredient._id %>">
+            <%= ingredient.name %>
+          </a>
+        </li>
+      <% }) %>
+    </ul>
+  <% } else { %>
+    <p>No ingredients have been created yet.</p>
+  <% } %>
+
+  <a href="/ingredients/new">Add New Ingredient</a>
+
+</body>
+</html>

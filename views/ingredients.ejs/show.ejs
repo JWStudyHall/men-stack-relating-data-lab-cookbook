@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= ingredient.name %></title>
+</head>
+<body>
+
+  <%- include("partials/nav.ejs", { user }) %>
+
+  <h1><%= ingredient.name %></h1>
+
+  <a href="/ingredients">Back to Ingredients</a>
+
+</body>
+</html>

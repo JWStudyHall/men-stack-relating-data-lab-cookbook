@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= recipe.name %></title>
+</head>
+<body>
+
+  <%- include("partials/nav.ejs", { user }) %>
+
+  <h1><%= recipe.name %></h1>
+
+  <% if (recipe.instructions) { %>
+    <h3>Instructions</h3>
+    <p><%= recipe.instructions %></p>
+  <% } else { %>
+    <p>No instructions provided.</p>
+  <% } %>
+
+  <a href="/recipes">Back to My Recipes</a>
+
+</body>
+</html>

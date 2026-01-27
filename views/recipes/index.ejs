@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Recipes</title>
+</head>
+<body>
+
+  <%- include("partials/nav.ejs", { user }) %>
+
+  <h1>My Recipes</h1>
+
+  <% if (recipes.length) { %>
+    <ul>
+      <% recipes.forEach(recipe => { %>
+        <li>
+          <a href="/recipes/<%= recipe._id %>">
+            <%= recipe.name %>
+          </a>
+        </li>
+      <% }) %>
+    </ul>
+  <% } else { %>
+    <p>You have not created any recipes yet.</p>
+  <% } %>
+
+  <a href="/recipes/new">Create New Recipe</a>
+
+</body>
+</html>
